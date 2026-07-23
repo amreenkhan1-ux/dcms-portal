@@ -1,0 +1,24 @@
+# Node Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js Build Output
+.next/
+**/.next/
+out/
+**/.out/
+
+# Environment Variables (Passwords / Keys)
+.env
+**/.env
+.env*.local
+
+# Logs & Debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS / Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
